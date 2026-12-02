@@ -4,6 +4,11 @@
 Timeline of notable FixNow changes.
 Detailed notes live under link:changelog-details/[changelog-details/].
 
+== 2026-12-02 — Transitive tar 7.5.24
+
+* Bumped indirect `tar` from 7.5.10 to 7.5.24 in `pnpm-lock.yaml` (via `nitropack` → `@vercel/nft` → `@mapbox/node-pre-gyp` in the SolidStart/Vinxi build toolchain; FixNow `src/` does not import `tar`).
+* Upstream 7.5.24 rejects non-finite PAX `size` values (CVE-2026-140242 / GHSA-ph3c-p786-j4rp), closing extract/list/re-pack pathology when parsing untrusted archives.
+
 == 2026-11-15
 
 === README contents list
